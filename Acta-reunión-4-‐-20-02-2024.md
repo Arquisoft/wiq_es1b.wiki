@@ -8,7 +8,7 @@
 Clase de laboratorio
 ## Decisiones:
 1. Reparto del trabajo:
-- Diseño de la interfaz de usuario: Mauro y Lucas.
+- Diseño del juego: Mauro y Lucas.
 - Generación de preguntas: María y Álex.
 2. Generación de preguntas al iniciar sesión.
 3. Se van a generar 4 respuestas por pregunta.
