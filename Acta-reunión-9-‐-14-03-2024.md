@@ -6,7 +6,7 @@
 ## Vía:
 Grupo de Teams
 ## Objetivo:
-- Asignar tareas pendientes.
+Asignar tareas pendientes.
 ## Decisiones:
 - Actualizar el modelo de la base de datos.
 - Arreglar el error al parsear la fecha de creación de usuario.
